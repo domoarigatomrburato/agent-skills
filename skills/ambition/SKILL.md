@@ -40,6 +40,8 @@ Answers about "what an expert would do" turn generic unless they rest on the act
   the evidence shows it should change. Look where the task points or the user names; do
   not go through their other repositories or accounts in search of material. When the
   material is likely elsewhere, ask for it.
+- The prompt may be older than the work. When the material shows that parts of it are
+  already answered, say which, and rewrite toward what is still open.
 - When the field is unfamiliar, look up its methods and tools before naming them. Name only
   methods, standards, libraries, datasets and rules that exist.
 - Mark what you verified apart from what you infer.
