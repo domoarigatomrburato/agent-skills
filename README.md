@@ -7,6 +7,7 @@ required.
 | Skill | Purpose |
 |---|---|
 | `grilling` | Challenge a plan through focused, consequential questions. |
+| `ambition` | Rewrite a task's prompt before doing it: deeper by default (rawest material, real methods, an outside check), or aimed higher or wider when you ask or it sees a signal. |
 | `domain-modeling` | Clarify domain concepts and record concise, durable decisions. |
 | `improve-architecture` | Find deepening opportunities in a codebase: rank refactor candidates that turn shallow modules into deep ones, in the chat, then work through the one you pick. |
 | `inquisition` | Clean up a set of changes with parallel reviewers, then review the result for bugs at a review level you name, high by default, with independent verifiers at the max level; fix supported issues. |
@@ -132,7 +133,7 @@ changes. It works only in Claude Code, so install it for Claude Code alone (see 
 Install from the published GitHub repository for local Cursor, Codex, and Claude:
 
 ```bash
-npx skills@latest add domoarigatomrburato/agent-skills -g --skill grilling domain-modeling improve-architecture inquisition ideogram-prompt krea-prompt z-image-prompt drawthings token-audit --agent universal claude-code -y
+npx skills@latest add domoarigatomrburato/agent-skills -g --skill grilling ambition domain-modeling improve-architecture inquisition ideogram-prompt krea-prompt z-image-prompt drawthings token-audit --agent universal claude-code -y
 ```
 
 The memory audit works only in Claude Code, so it is installed for Claude Code alone:
@@ -176,6 +177,10 @@ Architecture on `improve-codebase-architecture` and `codebase-design` as publish
 questioning, domain vocabulary, ADR practices and the deep-module vocabulary while
 removing cross-skill dependencies, the HTML report and the parallel design subagents,
 and narrowing activation and scope.
+
+Ambition paraphrases the altitude, depth and range lenses and the deeper-version prompt from
+Felix Rieseberg's post [How to be more ambitious: a tutorial for humans with models](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/);
+no text of the post is copied.
 
 The prompting skills quote their official sources in their `references` folders:
 
