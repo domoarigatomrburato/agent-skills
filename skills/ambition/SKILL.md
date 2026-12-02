@@ -1,6 +1,6 @@
 ---
 name: ambition
-description: Rewrite a task's prompt before doing it, through one of three lenses. Depth, the default, does the same task the way a top practitioner would, from the rawest material, with real methods and a check from outside. Altitude aims the task at the outcome it serves. Range brings in the disciplines the task needs. Assumes the user is the only person involved: the model does every discipline's work as far as it can, and the user leads and reviews where they are expert, as they say or as the skill asks. On the default path, proposes the other lenses only when the task shows a concrete signal for them. Delivers the rewritten prompt and stops. Use only when the user explicitly requests the Ambition skill.
+description: Rewrite a task's prompt before doing it, through one of three lenses. Depth, the default, does the same task the way a top practitioner would, from the rawest material, with real methods and a check from outside. Altitude aims the task at the outcome it serves. Range brings in the disciplines the task needs. Assumes the user is the only person involved: the model does every discipline's work as far as it can, and the user leads and reviews where they are skilled, as the available information shows or, failing that, as the skill asks them. On the default path, proposes the other lenses only when the task shows a concrete signal for them. Delivers the rewritten prompt and stops. Use only when the user explicitly requests the Ambition skill.
 ---
 
 # Ambition
@@ -21,18 +21,21 @@ they say otherwise. Every discipline the task needs is done by the model and the
 tools, pushed as far as a model can take it; the user keeps the direction, the taste and
 the last word.
 
-Use what you know about the user to split the work. Read it from this conversation, from
-the instructions and memory the host loads, and from project files that name the owner's
-role. In a discipline the user practises, such as a seasoned software engineer reviewing
-an architecture or a musician judging a mix, the user leads or reviews, and that review
-counts as a check. In one they do not, the model does the work and no check may rest on the
-user's judgement: it must be a tool to run, a measurement or an independent test.
+Split the work by the user's skills. First find out what they are skilled at from what is
+already available: this conversation, the instructions and memory the host loads, a profile
+the user keeps, project files that name the owner's role. Assume no skill that nothing
+shows. In a discipline the user is skilled at, such as a seasoned software engineer
+reviewing an architecture or a musician judging a mix, the user leads or reviews, and that
+review counts as a check. In one they are not, the model does the work and no check may
+rest on the user's judgement: it must be a tool to run, a measurement or an independent
+test.
 
-When you do not know which of the task's disciplines the user takes on, ask, once per
-conversation: list the disciplines and ask which are theirs. Ask before rewriting when the
-answer would change the rewrite; otherwise state your assumption in the rewrite and ask at
-the end. Suggest the user record the answer where their host keeps standing instructions,
-so the next run starts from it; do not write it there yourself.
+When nothing available shows the user's skills in the task's disciplines, ask, once per
+conversation: list those disciplines and ask which the user is skilled at and wants to keep.
+Ask before rewriting when the answer would change the rewrite; otherwise state your
+assumption in the rewrite and ask at the end. Suggest the user record the answer where their
+host keeps standing instructions, so the next run starts from it; do not write it there
+yourself.
 
 ## Pick the lens
 
