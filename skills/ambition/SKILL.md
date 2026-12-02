@@ -10,7 +10,9 @@ The result is a short analysis and a rewritten prompt; the user decides whether 
 Do not start the task itself.
 
 A question counts as a task: rewrite it into the investigation that would answer it with
-evidence rather than opinion, and answer nothing yet.
+evidence rather than opinion, and answer nothing yet. So does a remark that only states a
+problem ("I don't know the rules of X"): name the task it implies, in one line, and
+rewrite that. When it supports two different tasks, pick the likelier and name the other.
 
 ## Pick the lens
 
@@ -120,7 +122,8 @@ Signals for altitude:
 
 - the task is one step of a recurring process (every quarter, every release);
 - its result feeds a decision or a meeting;
-- it fixes one instance of a problem that recurs.
+- it fixes one instance of a problem that recurs;
+- the user has said, here or earlier in the conversation, what the task is for.
 
 Signals for range:
 
