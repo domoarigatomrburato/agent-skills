@@ -113,7 +113,9 @@ what is missing and how the user can provide it.
 
 Do not assume resources the user has not mentioned: people to hire, a budget, hardware, paid
 services. When a step or a check needs one, mark it, and give first what the model and the
-user's own tools can do. When the user's means are unknown and change the plan, ask.
+user's own tools can do. When the user names a kind of tool rather than one, make choosing
+it by stated criteria a step of the rewritten prompt. When the user's means are unknown and
+change the plan, ask.
 
 ## When it does not pay
 
