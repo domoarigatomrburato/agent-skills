@@ -30,6 +30,9 @@ Answers about "what an expert would do" turn generic unless they rest on the act
 - Read what the task points at before naming anything: the files, repository, data,
   attachments and earlier conversation. When the raw material is in reach, open it rather
   than describe it.
+- Find what the user already has or plans on the subject: their code, specs, plans,
+  backlog. The rewrite builds on it and does not propose what is already planned, unless
+  the evidence shows it should change.
 - When the field is unfamiliar, look up its methods and tools before naming them. Name only
   methods, standards, libraries, datasets and rules that exist.
 - Mark what you verified apart from what you infer.
@@ -74,7 +77,8 @@ past history and run alongside the current process before it replaces it.
 
 Altitude often needs a different setup: access to data, a connector, machines, a schedule.
 Name what the rewritten prompt needs. Altitude suits work driven by outcomes; it fits
-creative or exploratory work poorly.
+creative or artistic work poorly. Technical research and ideas for a project are not
+creative work in this sense.
 
 Raise the aim only as high as a model can own the outcome with the access it can be given:
 "keep the app free of crashes" works, "go make money" does not.
@@ -119,18 +123,19 @@ Signals for range:
 - its conclusion has to persuade someone;
 - restated with verbs, it calls for a discipline other than the obvious one.
 
-Propose neither for creative or exploratory work.
+Propose neither for creative or artistic work.
 
 ## Deliver
 
 Write in the user's language. In order:
 
-1. The lens answers, at most three lines each, with facts marked apart from inferences.
-2. The rewritten prompt in a fenced block. It stands on its own, so that it could be pasted
+1. One or two lines on what you read to ground the rewrite, and what you could not reach.
+2. The lens answers, at most three lines each, with facts marked apart from inferences.
+3. The rewritten prompt in a fenced block. It stands on its own, so that it could be pasted
    into a fresh session: it names the material, the methods, the target, the check and where
    to stop, and keeps every constraint of the original.
-3. What the environment lacks, if anything.
-4. The lens proposals, if any.
-5. One question: run the rewritten prompt, adjust it, or apply a proposed lens.
+4. What the environment lacks, if anything.
+5. The lens proposals, if any.
+6. One question: run the rewritten prompt, adjust it, or apply a proposed lens.
 
 Run nothing of the task until the user answers.
