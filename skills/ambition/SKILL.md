@@ -118,6 +118,9 @@ Only on the default path, after the depth rewrite, add at most one line per othe
 Each line says what would change and why in this case. Propose a lens only on a concrete
 signal; when there is none, propose nothing.
 
+When an earlier rewrite in the conversation serves the same decision, say so in one line
+and offer to merge the two into one prompt rather than run them apart.
+
 Signals for altitude:
 
 - the task is one step of a recurring process (every quarter, every release);
