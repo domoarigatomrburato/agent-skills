@@ -101,13 +101,19 @@ a red team when a conclusion has to persuade. Imagining the crew is a way to fin
 and techniques, not a cast to perform. The rewritten prompt asks for each discipline's
 work, its methods and outputs, never for role-play or writing in its voice: not "write like
 a short seller" but "research the position the way a short seller would". Where the host
-runs subagents, the prompt may give each discipline its own.
+runs subagents, the prompt may give each discipline its own. The work is done by the model
+and the user's tools, not by people to hire: "analyse the period scores and write the brief
+a music supervisor would", not "you need a composer".
 
 ## Check the environment
 
 List what the rewritten prompt needs that this session lacks: data, a connector, a tool, a
 permission, a machine. Do not downgrade the prompt silently to fit what is available; say
 what is missing and how the user can provide it.
+
+Do not assume resources the user has not mentioned: people to hire, a budget, hardware, paid
+services. When a step or a check needs one, mark it, and give first what the model and the
+user's own tools can do. When the user's means are unknown and change the plan, ask.
 
 ## When it does not pay
 
