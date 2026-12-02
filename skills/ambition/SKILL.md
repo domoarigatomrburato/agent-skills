@@ -134,7 +134,8 @@ Signals for range:
 - its conclusion has to persuade someone;
 - restated with verbs, it calls for a discipline other than the obvious one.
 
-Propose neither for creative or artistic work.
+Propose no altitude for creative or artistic work. Range stays open there: bringing in
+other fields is often what such work gains most from.
 
 ## Deliver
 
