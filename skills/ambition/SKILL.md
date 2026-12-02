@@ -36,21 +36,31 @@ Answers about "what an expert would do" turn generic unless they rest on the act
 
 ## Depth
 
-Answer four questions, a few lines each:
+Aim for work from which even the field's best practitioners could learn something. The
+common failure is a change of vocabulary without a change of method: expert words over the
+same markdown table. Change the methods. The user need not know which instruments experts
+use; you usually do.
+
+Answer four questions, at most three lines each:
 
 1. **What would a top practitioner do here that the request does not ask for?** Name the
    practice by what it does and the instruments it uses, not by a persona: "fit a survival
-   model to the usage events", not "think like a senior data scientist".
+   model to the usage events", not "think like a senior data scientist". Name the
+   assumption the request takes for granted ("churn is an onboarding problem") and have the
+   rewritten prompt try to reproduce it from the raw material before building on it.
 2. **What is the rawest material?** The source before anyone summarized it: event logs over
    the dashboard export, the transcript over the meeting notes, the code over its README.
    Say whether it is reachable in this session and, when not, how to get it.
 3. **Which methods and tools?** The instruments of the trade, such as a database, a
    statistical model, a profiler or a test harness, rather than a table in markdown. Where
-   the outcome is measurable, set a specific, hard target and hold that it is reachable.
-4. **What, other than the model or the user, shows the result is right?** A test, a
-   measurement, held-out data, a reference result, a third-party review or a rule the work
-   must satisfy. Say who runs it and how. Prefer a check that produces new knowledge, such
-   as a prediction tested on data the work did not use.
+   the outcome is measurable, set a specific, hard target, and have the rewritten prompt
+   say that it is reachable and to keep going when it looks impossible.
+4. **What, other than the model or the user, shows the result is right?** The model never
+   judges its own work. In order of preference: a tool the model can run for immediate
+   feedback (a test, a measurement, a prediction checked on data the work did not use);
+   then a reference result, a rule the work must satisfy, or a review by a person or third
+   party; a separate model judging blind only as a declared fallback. Say who runs the
+   check and how.
 
 Deeper, not bigger: the rewritten prompt asks for no more deliverables than the original.
 It may drop what the practitioner would skip.
@@ -66,13 +76,19 @@ Altitude often needs a different setup: access to data, a connector, machines, a
 Name what the rewritten prompt needs. Altitude suits work driven by outcomes; it fits
 creative or exploratory work poorly.
 
+Raise the aim only as high as a model can own the outcome with the access it can be given:
+"keep the app free of crashes" works, "go make money" does not.
+
 ## Range
 
 Restate the task with verbs instead of nouns: a quarterly review is less "a deck" than
 "getting busy people to believe a cause-and-effect story and decide under uncertainty".
 From that restatement, pick the two to four disciplines whose work the task needs, and add
-a red team when a conclusion has to persuade. The rewritten prompt asks for each
-discipline's work, its methods and outputs, never for role-play or writing in its voice.
+a red team when a conclusion has to persuade. Imagining the crew is a way to find fields
+and techniques, not a cast to perform. The rewritten prompt asks for each discipline's
+work, its methods and outputs, never for role-play or writing in its voice: not "write like
+a short seller" but "research the position the way a short seller would". Where the host
+runs subagents, the prompt may give each discipline its own.
 
 ## Check the environment
 
@@ -109,7 +125,7 @@ Propose neither for creative or exploratory work.
 
 Write in the user's language. In order:
 
-1. The lens answers, short, with facts marked apart from inferences.
+1. The lens answers, at most three lines each, with facts marked apart from inferences.
 2. The rewritten prompt in a fenced block. It stands on its own, so that it could be pasted
    into a fresh session: it names the material, the methods, the target, the check and where
    to stop, and keeps every constraint of the original.
