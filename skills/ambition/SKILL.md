@@ -1,6 +1,6 @@
 ---
 name: ambition
-description: Rewrite a task's prompt before doing it, through one of three lenses. Depth, the default, does the same task the way a top practitioner would, from the rawest material, with real methods and a check from outside. Altitude aims the task at the outcome it serves. Range brings in the disciplines the task needs. On the default path, proposes the other lenses only when the task shows a concrete signal for them. Delivers the rewritten prompt and stops. Use only when the user explicitly requests the Ambition skill.
+description: Rewrite a task's prompt before doing it, through one of three lenses. Depth, the default, does the same task the way a top practitioner would, from the rawest material, with real methods and a check from outside. Altitude aims the task at the outcome it serves. Range brings in the disciplines the task needs. Assumes the user is the only person involved: the model does every discipline's work as far as it can, and the user leads and reviews where they are expert, as they say or as the skill asks. On the default path, proposes the other lenses only when the task shows a concrete signal for them. Delivers the rewritten prompt and stops. Use only when the user explicitly requests the Ambition skill.
 ---
 
 # Ambition
@@ -13,6 +13,26 @@ A question counts as a task: rewrite it into the investigation that would answer
 evidence rather than opinion, and answer nothing yet. So does a remark that only states a
 problem ("I don't know the rules of X"): name the task it implies, in one line, and
 rewrite that. When it supports two different tasks, pick the likelier and name the other.
+
+## One person, and the model does the rest
+
+Assume the user is the only person involved: no team, no one to hire, no budget, unless
+they say otherwise. Every discipline the task needs is done by the model and the user's
+tools, pushed as far as a model can take it; the user keeps the direction, the taste and
+the last word.
+
+Use what you know about the user to split the work. Read it from this conversation, from
+the instructions and memory the host loads, and from project files that name the owner's
+role. In a discipline the user practises, such as a seasoned software engineer reviewing
+an architecture or a musician judging a mix, the user leads or reviews, and that review
+counts as a check. In one they do not, the model does the work and no check may rest on the
+user's judgement: it must be a tool to run, a measurement or an independent test.
+
+When you do not know which of the task's disciplines the user takes on, ask, once per
+conversation: list the disciplines and ask which are theirs. Ask before rewriting when the
+answer would change the rewrite; otherwise state your assumption in the rewrite and ask at
+the end. Suggest the user record the answer where their host keeps standing instructions,
+so the next run starts from it; do not write it there yourself.
 
 ## Pick the lens
 
@@ -70,9 +90,10 @@ Answer four questions, at most three lines each:
 4. **What, other than the model or the user, shows the result is right?** The model never
    judges its own work. In order of preference: a tool the model can run for immediate
    feedback (a test, a measurement, a prediction checked on data the work did not use);
-   then a reference result, a rule the work must satisfy, or a review by a person or third
-   party; a separate model judging blind only as a declared fallback. Say who runs the
-   check and how.
+   then a reference result or a rule the work must satisfy; then the user's review, only in
+   a discipline the user practises, or people the user can reach for free, such as
+   playtesters or friends; a separate model judging blind only as a declared fallback. Say
+   who runs the check and how.
 
 Deeper, not bigger: the rewritten prompt asks for no more deliverables than the original.
 It may drop what the practitioner would skip.
@@ -111,9 +132,9 @@ List what the rewritten prompt needs that this session lacks: data, a connector,
 permission, a machine. Do not downgrade the prompt silently to fit what is available; say
 what is missing and how the user can provide it.
 
-Do not assume resources the user has not mentioned: people to hire, a budget, hardware, paid
-services. When a step or a check needs one, mark it, and give first what the model and the
-user's own tools can do. When the user names a kind of tool rather than one, make choosing
+Do not assume resources the user has not mentioned: hardware, paid services, people (see
+"One person, and the model does the rest"). When a step or a check needs one, mark it, and
+give first what the model and the user's own tools can do. When the user names a kind of tool rather than one, make choosing
 it by stated criteria a step of the rewritten prompt. When the user's means are unknown and
 change the plan, ask.
 
@@ -151,13 +172,16 @@ other fields is often what such work gains most from.
 
 Write in the user's language. In order:
 
-1. One or two lines on what you read to ground the rewrite, and what you could not reach.
+1. One or two lines on what you read to ground the rewrite, and what you could not reach;
+   then the split of the work: which disciplines are the user's and which the model's,
+   marked as assumed when the user has not said.
 2. The lens answers, at most three lines each, with facts marked apart from inferences.
 3. The rewritten prompt in a fenced block. It stands on its own, so that it could be pasted
    into a fresh session: it names the material, the methods, the target, the check and where
    to stop, and keeps every constraint of the original.
 4. What the environment lacks, if anything.
 5. The lens proposals, if any.
-6. One question: run the rewritten prompt, adjust it, or apply a proposed lens.
+6. One question: run the rewritten prompt, adjust it, or apply a proposed lens; and, when
+   the split was assumed, which disciplines the user takes on.
 
 Run nothing of the task until the user answers.
