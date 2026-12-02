@@ -9,6 +9,9 @@ Before a task is done, rewrite its prompt so it asks for more ambitious work, th
 The result is a short analysis and a rewritten prompt; the user decides whether to run it.
 Do not start the task itself.
 
+A question counts as a task: rewrite it into the investigation that would answer it with
+evidence rather than opinion, and answer nothing yet.
+
 ## Pick the lens
 
 - The user named a lens: use that one and propose no other.
@@ -32,7 +35,9 @@ Answers about "what an expert would do" turn generic unless they rest on the act
   than describe it.
 - Find what the user already has or plans on the subject: their code, specs, plans,
   backlog. The rewrite builds on it and does not propose what is already planned, unless
-  the evidence shows it should change.
+  the evidence shows it should change. Look where the task points or the user names; do
+  not go through their other repositories or accounts in search of material. When the
+  material is likely elsewhere, ask for it.
 - When the field is unfamiliar, look up its methods and tools before naming them. Name only
   methods, standards, libraries, datasets and rules that exist.
 - Mark what you verified apart from what you infer.
