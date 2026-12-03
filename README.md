@@ -7,7 +7,7 @@ required.
 | Skill | Purpose |
 |---|---|
 | `grilling` | Challenge a plan through focused, consequential questions. |
-| `ambition` | Rewrite a task's prompt before doing it: deeper by default (rawest material, real methods, an outside check), or aimed higher or wider when you ask or it sees a signal. Assumes you are the only person involved: the model does every discipline it can, you lead where you are expert. |
+| `ambition` | Rewrite a task's prompt before doing it: deeper by default (rawest material, real methods, an outside check), or aimed higher or wider when you ask, which it proposes on a concrete signal; it stops before doing the task. Assumes you are the only person involved: the model does every discipline it can, you lead where you are expert. |
 | `domain-modeling` | Clarify domain concepts and record concise, durable decisions. |
 | `improve-architecture` | Find deepening opportunities in a codebase: rank refactor candidates that turn shallow modules into deep ones, in the chat, then work through the one you pick. |
 | `inquisition` | Clean up a set of changes with parallel reviewers, then review the result for bugs at a review level you name, high by default, with independent verifiers at the max level; fix supported issues. |
