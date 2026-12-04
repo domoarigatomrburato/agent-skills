@@ -22,18 +22,25 @@ it to the goal behind the goal; range widens it to the other disciplines it need
 user names a lens, use it and propose no other. Otherwise apply depth; altitude and range are
 only proposed, on a signal (see Deliver).
 
+Whatever the lens, the rewritten prompt hands over what the original asked for and nothing
+more: a question gets one answer with its evidence, a fix gets the fix, and range's
+disciplines feed that one deliverable. Data, scripts and experiments made along the way are
+not handed over, and the run changes none of the user's files beyond what the original asked.
+
 ## Read before naming anything
 
 Expert advice turns generic unless it rests on the actual case.
 
 - Read what the task points at: files, repository, data, attachments, earlier conversation.
   Open the material that bears on the request (notes, logs, results), not just its names.
-  Look nowhere else, not through the user's other repositories or accounts; when the task
-  implies material you cannot see, such as a project or earlier attempts, ask for it.
+  Of the user's own material read nothing else, not their other repositories or accounts;
+  when the task implies material you cannot see, such as a project or earlier attempts, ask
+  for it. Looking up a field's methods and checking which tools this session has are not
+  roaming; gather none of the evidence the rewritten prompt itself asks for.
 - Build on what the user already has or plans (code, specs, backlog), and propose nothing
   already planned unless the evidence says it should change. When the prompt is older than
-  the work, say what is answered and rewrite toward what is still open, rather than asking
-  again what the work has settled.
+  the work, say what the work has answered; the rewrite asks for what is still open instead,
+  and that becomes its deliverable.
 - In an unfamiliar field, look up its methods and tools first, and name only methods, tools,
   datasets and rules that exist. Mark what you verified apart from what you infer.
 
@@ -52,13 +59,15 @@ user is skilled, they lead or review, and that review counts as a check; elsewhe
 works and no check rests on their judgement. When nothing shows their skills in the task's
 disciplines, list those and ask, once per conversation, which they practise and keep: first if
 the answer changes the rewrite, else at the end with your assumption. Suggest they record it
-in the host's standing instructions; do not write it yourself.
+in the host's standing instructions; do not write it yourself. Left unanswered, the
+assumption stands: do not ask or suggest it again in that conversation. When the task is the
+user's own learning, the user practises; the model designs the exercises and runs the checks.
 
 ## Depth
 
 Aim for work the field's best practitioners could learn from. Asked to act as experts,
 models change vocabulary, not method: change the method; you usually know the experts'
-instruments even when the user does not. Answer, at most three lines each:
+instruments even when the user does not. Answer:
 
 1. **What would a top practitioner do that the request does not ask?** Name the practice by
    what it does and its instruments, not a persona: "fit a survival model to the usage
@@ -69,7 +78,11 @@ instruments even when the user does not. Answer, at most three lines each:
    logs over the dashboard export. Say whether this session can reach it, and how to get it.
 3. **Which methods and tools?** The trade's instruments (a database, a statistical model, a
    test harness), not a markdown table. Where the outcome is measurable, set a specific,
-   hard target; the prompt says it is reachable and to keep going when it looks impossible.
+   hard target anchored to a known requirement, a published reference or a measured
+   baseline. Invent no number: when the baseline is still to be measured, the prompt measures
+   it first and only then fixes the target, as a stated step beyond it. The prompt says the
+   target is reachable and to keep going when it looks impossible, up to a stated ceiling of
+   effort (time or runs), where it reports what it has.
 4. **What, other than the model or the user, shows the result is right?** The model never
    judges its own work. Prefer, in order: a tool the model runs for immediate feedback (a
    test, a measurement, a prediction checked on unseen data); a reference result or rule;
@@ -79,17 +92,16 @@ instruments even when the user does not. Answer, at most three lines each:
    runs each check and how, using what this session can already run (installed tools, a
    browser, runtimes).
 
-Deeper, not bigger: where to stop hands over what the original asked for and nothing more;
-a question gets one answer with its evidence, a fix gets the fix. Data, scripts and
-experiments may be made along the way, in proportion to the decision, but are not handed
-over. Drop what the practitioner would skip.
+Deeper, not bigger: the same deliverable (see The lenses), done better. Drop what the
+practitioner would skip.
 
 ## Altitude
 
 Aim the prompt at what should happen after the task, or at a system that keeps producing it:
 "fix this crash" becomes "keep the app free of crashes". It suits work driven by outcomes,
-not creative or artistic work, scope and planning included: there the outcome is taste, which
-no system keeps producing. Technical research and project ideas are not creative work. Go
+not creative or artistic work: there the outcome is taste, which no system keeps producing.
+The design, scope and planning of a creative work are creative; research and ideas for a
+technical project, and learning a craft, are not. Go
 only as high as a model can own with the access it can be given; "go make money" is too high.
 A changed process is checked against past history and runs beside the current one before
 replacing it. Name the setup it needs: data, connectors, machines, a schedule.
@@ -107,11 +119,13 @@ discipline may get its own.
 
 ## Deliver
 
-In the user's language, in this order:
+In the user's language, the rewritten prompt included. Keep everything outside the prompt
+under about 250 words: the substance belongs in the prompt, not in the analysis around it.
+In this order:
 
 1. What you read and could not reach; the split of disciplines, marked as assumed when the
-   user has not said.
-2. The lens answers, facts marked apart from inferences.
+   user has not said. Two or three lines.
+2. The lens answers, at most three lines each, facts marked apart from inferences.
 3. The rewritten prompt in a fenced block, standing alone for a fresh session: material,
    methods, target, check and where to stop, with every constraint of the original.
 4. What the prompt needs that this session lacks, such as data, a permission or a machine,
