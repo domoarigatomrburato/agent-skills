@@ -2,6 +2,7 @@
   "name": "DomoArigatoMrBurato-skills",
   "skills": [
     "./skills/grilling",
+    "./skills/ambition",
     "./skills/domain-modeling",
     "./skills/improve-architecture",
     "./skills/inquisition",

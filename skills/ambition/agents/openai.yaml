@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ambition"
+  short_description: "Rewrite a task's prompt for deeper, higher or wider work"
+policy:
+  allow_implicit_invocation: false
