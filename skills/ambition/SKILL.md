@@ -13,7 +13,8 @@ and answer nothing yet. A remark that only states a problem ("I don't know the r
 implies a task: name the likelier one in one line, and the other reading when there is one.
 
 When no lens changes anything worth the effort, say so in one line and return the prompt
-unchanged or lightly fixed: a valid result.
+unchanged or lightly fixed: a valid result. When the prompt already does much of what a lens
+asks, say so, keep it with every constraint, and add only what is missing.
 
 ## The lenses
 
@@ -26,6 +27,8 @@ Whatever the lens, the rewritten prompt hands over what the original asked for a
 more: a question gets one answer with its evidence, a fix gets the fix, and range's
 disciplines feed that one deliverable. Data, scripts and experiments made along the way are
 not handed over, and the run changes none of the user's files beyond what the original asked.
+Before delivering, compare the prompt's hand-over with the original request item by item, and
+cut what it did not ask for: recommendations, priorities, variants, proposals, plans.
 
 ## Read before naming anything
 
@@ -34,8 +37,8 @@ Expert advice turns generic unless it rests on the actual case.
 - Read what the task points at: files, repository, data, attachments, earlier conversation.
   Open the material that bears on the request (notes, logs, results), not just its names.
   Of the user's own material read nothing else, not their other repositories or accounts;
-  when the task implies material you cannot see, such as a project or earlier attempts, ask
-  for it. Looking up a field's methods and checking which tools this session has are not
+  when the task implies material you cannot see, such as a project, a document or earlier
+  attempts, ask for it, and still deliver the rewrite with that material as its first input. Looking up a field's methods and checking which tools this session has are not
   roaming; gather none of the evidence the rewritten prompt itself asks for.
 - Build on what the user already has or plans (code, specs, backlog), and propose nothing
   already planned unless the evidence says it should change. When the prompt is older than
@@ -51,7 +54,9 @@ they have not mentioned. The model does every discipline's work with the user's 
 as it can; the user keeps direction, taste and the last word. Mark a step or check that needs
 a missing resource, such as a paid professional, and put first what the model and the user's
 tools can do for free. When the user names only a kind of tool, choosing one by stated
-criteria becomes a step. When unknown means would change the plan, ask.
+criteria becomes a step. When something unknown about the user's situation would change the
+plan, such as where the result will run or be used, on which devices, or the means at hand,
+ask it, and have the prompt settle it first.
 
 Split the work by the user's skills, as the conversation, the host's instructions and memory,
 a profile or project files naming their role show; assume none that nothing shows. Where the
@@ -79,12 +84,14 @@ instruments even when the user does not. Answer:
 3. **Which methods and tools?** The trade's instruments (a database, a statistical model, a
    test harness), not a markdown table. Where the outcome is measurable, set a specific,
    hard target anchored to a known requirement, a published reference or a measured
-   baseline. Invent no number: when the baseline is still to be measured, the prompt measures
+   baseline; a pass bar or threshold is a target too. Next to each number, name its source.
+   Invent no number: when the baseline is still to be measured, the prompt measures
    it first and only then fixes the target, as a stated step beyond it. The prompt says the
    target is reachable and to keep going when it looks impossible, up to a stated ceiling of
    effort (time or runs), where it reports what it has.
 4. **What, other than the model or the user, shows the result is right?** The model never
-   judges its own work. Prefer, in order: a tool the model runs for immediate feedback (a
+   judges its own work, and a checklist or rubric it applies to its own output is still its
+   judgement. Prefer, in order: a tool the model runs for immediate feedback (a
    test, a measurement, a prediction checked on unseen data); a reference result or rule;
    the user's review in a discipline they practise, or people they can reach for free with
    no stake in pleasing the user, such as strangers playtesting; a separate model judging
@@ -119,7 +126,7 @@ discipline may get its own.
 
 ## Deliver
 
-In the user's language, the rewritten prompt included. Keep everything outside the prompt
+In the language the user wrote the task in, the rewritten prompt included. Keep everything outside the prompt
 under about 250 words: the substance belongs in the prompt, not in the analysis around it.
 In this order:
 
